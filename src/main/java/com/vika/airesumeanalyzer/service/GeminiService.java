@@ -8,7 +8,7 @@ import com.google.genai.types.GenerateContentResponse;
 import com.fasterxml.jackson.databind.ObjectMapper;
 import com.vika.airesumeanalyzer.dto.AiAnalysisDTO;
 
-/*@Service
+@Service
 public class GeminiService {
 	private final ObjectMapper objectMapper = new ObjectMapper();	
 
@@ -58,10 +58,10 @@ public class GeminiService {
 		    throw new RuntimeException("Failed to parse AI response", e);
 		}
 	}
-	}*/
+	}
 
 
-@Service
+/*@Service
 public class GeminiService {
 
     public AiAnalysisDTO analyzeResume(String resumeText) {
@@ -76,4 +76,4 @@ public class GeminiService {
                 "78"
         );
     }
-}
+}*/

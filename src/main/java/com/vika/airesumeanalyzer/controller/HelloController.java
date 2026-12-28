@@ -30,7 +30,7 @@ import com.vika.airesumeanalyzer.dto.AiAnalysisDTO;
 import org.springframework.web.bind.annotation.CrossOrigin;
 import com.vika.airesumeanalyzer.model.ErrorResponse;
 
-@CrossOrigin(origins = "http://127.0.0.1:5500")
+@CrossOrigin(origins = "http://localhost:5173")
 @RestController
 @RequestMapping("/api")
 public class HelloController {
